@@ -1,0 +1,12 @@
+{
+  "id": "more_content_addon",
+  "name": "更多内容附加",
+  "version": "0.8.2",
+  "author": "you",
+  "description": "每角色独立配置藏品抽选权重（3 格提升 / 7 格降低）；新增「后勤缺陷 / 肌无力 / 进化 / 失明」四个 ENEMY MOD 与两件藏品；三位辅助角色机制增强（设置内可一键关闭）。",
+  "api_version": 3,
+  "game_version": "v0.5.3.2",
+  "load_order": 10,
+  "pck": "more_content_addon.pck",
+  "entry": "res://mods/more_content_addon/entry.gd"
+}

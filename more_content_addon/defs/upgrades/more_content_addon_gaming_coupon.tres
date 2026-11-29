@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="AbilityUpgrade" load_steps=3 format=3]
+
+[ext_resource type="Texture2D" path="res://sprites/update_item/yuzu_ticket.png" id="1"]
+[ext_resource type="Script" path="res://resources/upgrades/ability_upgrade.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+id = "more_content_addon_gaming_coupon"
+icon = ExtResource("1")
+name = "游戏机抵扣券"
+rare = 0
+order_num = -1
+special_rules = 0
+description = "小桃买wsitch2用的优惠券!\n最大持有4个"
+forward = "刷新花费-7.5%"
+negative = ""
+item_tags = 32768
+tags = Array[String](["金币"])
+weight = 1.0

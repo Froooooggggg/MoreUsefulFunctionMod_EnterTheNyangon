@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="GameMode" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/game_mode/game_mode.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+game_mode_name = "more_content_addon_muscle_weakness"
+game_mode_id = "more_content_addon_muscle_weakness"
+chip_enabled = true
+chip_kind = 0
+chip_weight = 1.0
+chip_include_boss = false

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="AbilityUpgrade" load_steps=3 format=3]
+
+[ext_resource type="Texture2D" path="res://sprites/update_item/machine_part.png" id="1"]
+[ext_resource type="Script" path="res://resources/upgrades/ability_upgrade.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+id = "more_content_addon_pressurized_coffee_machine"
+icon = ExtResource("1")
+name = "工程部造的加压咖啡机"
+rare = 2
+order_num = -1
+special_rules = 0
+description = "工程部造的加压咖啡机，据说能把人从瞌睡里直接炸醒。\n独特"
+forward = "每次刷新20%抽到咖啡，使得下回合造成伤害+20%（每回合最多5次）"
+negative = ""
+item_tags = 8
+tags = Array[String](["概率"])
+weight = 1.0

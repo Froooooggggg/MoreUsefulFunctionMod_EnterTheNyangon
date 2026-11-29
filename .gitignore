@@ -1,0 +1,14 @@
+# 构建产物（本地开发用，不进仓库）
+_build/
+*.pck
+*.tmp
+
+# 运行时数据（只存在于 user://mods/，不应进仓库）
+UserItemData.json
+settings.json
+
+# 系统 / 编辑器垃圾
+.DS_Store
+Thumbs.db
+desktop.ini
+.godot/
